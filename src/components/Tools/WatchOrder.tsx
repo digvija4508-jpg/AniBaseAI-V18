@@ -42,7 +42,7 @@ const WatchOrder: React.FC = () => {
       <header style={{ textAlign: 'center' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '1rem', marginBottom: '1rem' }}>
           <div style={{ background: '#10b981', borderRadius: '14px', padding: '0.75rem' }}>
-            <ListOrdered size={32} color="white" />
+            <ListOrdered size={32} color="#fff" />
           </div>
           <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>
             Series <span style={{ color: '#10b981' }}>Order</span> Helper
@@ -64,11 +64,11 @@ const WatchOrder: React.FC = () => {
             onKeyDown={(e) => e.key === 'Enter' && handleGenerate()}
             style={{
               width: '100%',
-              background: 'rgba(255, 255, 255, 0.03)',
-              border: '1px solid rgba(255, 255, 255, 0.1)',
+              background: 'rgba(0, 0, 0, 0.04)',
+              border: '1px solid rgba(0, 0, 0, 0.08)',
               borderRadius: '16px',
               padding: '1.25rem 3.5rem',
-              color: 'white',
+              color: 'var(--text-primary)',
               fontSize: '1.05rem',
               outline: 'none'
             }}
@@ -83,7 +83,7 @@ const WatchOrder: React.FC = () => {
               border: 'none',
               borderRadius: '10px',
               padding: '8px 16px',
-              color: 'white',
+              color: '#fff',
               cursor: 'pointer',
               fontWeight: 600,
               display: 'flex',
@@ -102,11 +102,11 @@ const WatchOrder: React.FC = () => {
               initial={{ opacity: 0, scale: 0.98 }}
               animate={{ opacity: 1, scale: 1 }}
               style={{
-                background: 'rgba(255, 255, 255, 0.02)',
-                border: '1px solid rgba(255, 255, 255, 0.05)',
+                background: 'rgba(0, 0, 0, 0.03)',
+                border: '1px solid var(--glass-border)',
                 borderRadius: '16px',
                 padding: '2rem',
-                color: '#e4e4e7',
+                color: 'var(--text-primary)',
                 lineHeight: '1.8',
                 fontSize: '1.05rem',
                 whiteSpace: 'pre-wrap'

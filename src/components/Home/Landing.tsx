@@ -64,7 +64,7 @@ const Landing: React.FC = () => {
           <span style={{ 
             padding: '0.6rem 1.2rem', 
             background: 'var(--accent-blue)', 
-            color: 'white', 
+            color: '#fff', 
             borderRadius: '100px', 
             fontSize: '0.85rem', 
             fontWeight: 800, 
@@ -103,7 +103,7 @@ const Landing: React.FC = () => {
               onClick={() => navigate('/hub')}
               style={{
                 background: 'var(--text-primary)',
-                color: 'white',
+                color: '#fff',
                 padding: '1.5rem 4rem',
                 borderRadius: '60px',
                 fontSize: '1.2rem',
@@ -134,7 +134,7 @@ const Landing: React.FC = () => {
             borderRadius: '60px',
             overflow: 'hidden',
             boxShadow: '0 50px 120px -20px rgba(45, 27, 77, 0.12)',
-            background: 'white'
+            background: 'var(--bg-color)'
           }}
         >
           <img 
@@ -149,7 +149,7 @@ const Landing: React.FC = () => {
       <section style={{ 
         width: '100%', 
         padding: '12rem 2rem 15rem', 
-        background: 'white',
+        background: 'var(--bg-color)',
         borderRadius: '120px 120px 0 0',
         marginTop: '-60px',
         zIndex: 20,
@@ -195,7 +195,7 @@ const Landing: React.FC = () => {
                   width: '320px',
                   height: '320px',
                   borderRadius: '50px',
-                  background: 'white',
+                  background: 'var(--bg-color)',
                   overflow: 'hidden',
                   padding: '2rem',
                   boxShadow: 'inset 0 0 40px rgba(0,0,0,0.02)'
@@ -231,7 +231,7 @@ const Landing: React.FC = () => {
         padding: '15rem 2rem', 
         textAlign: 'center',
         background: 'var(--text-primary)',
-        color: 'white',
+        color: '#fff',
         position: 'relative',
         overflow: 'hidden'
       }}>

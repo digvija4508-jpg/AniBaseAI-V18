@@ -70,8 +70,8 @@ const Dashboard: React.FC = () => {
           justifyContent: 'space-between', 
           alignItems: 'center',
           gap: '2rem',
-          background: 'linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1))',
-          border: '1px solid rgba(255, 255, 255, 0.05)',
+          background: 'rgba(0, 0, 0, 0.03)',
+          border: '1px solid rgba(0, 0, 0, 0.05)',
           overflow: 'hidden'
         }}
       >
@@ -114,7 +114,7 @@ const Dashboard: React.FC = () => {
           onClick={() => setShowNewSlotModal(true)}
           style={{
             background: 'var(--primary-color)',
-            color: 'white',
+            color: '#fff',
             border: 'none',
             padding: '0.75rem 1.5rem',
             borderRadius: '12px',
@@ -224,13 +224,13 @@ const Dashboard: React.FC = () => {
               <div style={{ display: 'flex', gap: '1rem', marginTop: '1rem' }}>
                 <button
                   onClick={() => setShowNewSlotModal(false)}
-                  style={{ flex: 1, padding: '10px', borderRadius: '8px', background: 'transparent', border: '1px solid var(--glass-border)', color: 'white', cursor: 'pointer' }}
+                  style={{ flex: 1, padding: '10px', borderRadius: '8px', background: 'transparent', border: '1px solid var(--glass-border)', color: 'var(--text-primary)', cursor: 'pointer' }}
                 >
                   Cancel
                 </button>
                 <button
                   onClick={handleCreateSlot}
-                  style={{ flex: 1, padding: '10px', borderRadius: '8px', background: 'var(--primary-color)', border: 'none', color: 'white', fontWeight: 600, cursor: 'pointer' }}
+                  style={{ flex: 1, padding: '10px', borderRadius: '8px', background: 'var(--primary-color)', border: 'none', color: '#fff', fontWeight: 600, cursor: 'pointer' }}
                 >
                   Create slot
                 </button>

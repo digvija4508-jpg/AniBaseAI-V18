@@ -115,20 +115,20 @@ const QuickRecommend: React.FC = () => {
         </p>
       </div>
 
-      <div style={{ display: 'flex', gap: '1rem', padding: '0.5rem', background: 'rgba(255,255,255,0.02)', borderRadius: '20px', border: '1px solid var(--glass-border)' }}>
+      <div style={{ display: 'flex', gap: '1rem', padding: '0.5rem', background: 'rgba(0, 0, 0, 0.04)', borderRadius: '20px', border: '1px solid var(--glass-border)' }}>
         <input
           type="text"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           onKeyPress={(e) => e.key === 'Enter' && handleQuickSearch()}
           placeholder="E.g. 'Epic Space Opera', 'Sad Romance', 'Overpowered MC'..."
-          style={{ flex: 1, background: 'transparent', border: 'none', padding: '1.25rem 1.5rem', color: 'white', fontSize: '1.1rem', outline: 'none' }}
+          style={{ flex: 1, background: 'transparent', border: 'none', padding: '1.25rem 1.5rem', color: 'var(--text-primary)', fontSize: '1.1rem', outline: 'none' }}
         />
         <button
           onClick={handleQuickSearch}
           style={{
             background: 'var(--primary-color)',
-            color: 'white',
+            color: '#fff',
             border: 'none',
             padding: '0 2rem',
             borderRadius: '16px',
@@ -150,7 +150,7 @@ const QuickRecommend: React.FC = () => {
           {results.length > 0 && (
             <button 
               onClick={() => setShowFilters(!showFilters)}
-              style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(255,255,255,0.05)', border: '1px solid var(--glass-border)', borderRadius: '8px', padding: '6px 12px', color: 'white', cursor: 'pointer', fontSize: '0.85rem' }}
+              style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(0, 0, 0, 0.05)', border: '1px solid var(--glass-border)', borderRadius: '8px', padding: '6px 12px', color: 'var(--text-primary)', cursor: 'pointer', fontSize: '0.85rem' }}
             >
               <Filter size={14} />
               Filters

@@ -55,7 +55,7 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ onConfirmPreferences }) =
     <div className="glass-panel" style={{ width: '100%', maxWidth: '600px', height: '500px', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
       <div style={{ padding: '1.5rem', borderBottom: '1px solid var(--glass-border)', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
         <div style={{ background: 'var(--primary-color)', borderRadius: '50%', padding: '0.5rem' }}>
-          <Bot size={20} color="white" />
+          <Bot size={20} color="#fff" />
         </div>
         <h2 style={{ fontSize: '1.25rem', fontWeight: 600 }}>AniReco Assistant</h2>
       </div>
@@ -73,7 +73,8 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ onConfirmPreferences }) =
                 maxWidth: '80%',
                 padding: '1rem',
                 borderRadius: '16px',
-                background: msg.sender === 'ai' ? 'rgba(255, 255, 255, 0.05)' : 'var(--primary-color)',
+                background: msg.sender === 'ai' ? 'rgba(0, 0, 0, 0.05)' : 'var(--primary-color)',
+                color: msg.sender === 'ai' ? 'var(--text-primary)' : '#fff',
                 border: msg.sender === 'ai' ? '1px solid var(--glass-border)' : 'none',
                 position: 'relative'
               }}
@@ -88,7 +89,7 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ onConfirmPreferences }) =
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            style={{ alignSelf: 'flex-start', padding: '0.5rem 1rem', background: 'rgba(255, 255, 255, 0.05)', borderRadius: '12px' }}
+            style={{ alignSelf: 'flex-start', padding: '0.5rem 1rem', background: 'rgba(0, 0, 0, 0.05)', borderRadius: '12px' }}
           >
             <span style={{ fontSize: '0.875rem', color: '#a1a1aa' }}>Assistant is typing...</span>
           </motion.div>
@@ -104,11 +105,11 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ onConfirmPreferences }) =
           placeholder="Type your favorite genre or anime..."
           style={{
             flex: 1,
-            background: 'rgba(255, 255, 255, 0.05)',
+            background: 'rgba(0, 0, 0, 0.05)',
             border: '1px solid var(--glass-border)',
             borderRadius: '12px',
             padding: '0.75rem 1rem',
-            color: 'white',
+            color: 'var(--text-primary)',
             outline: 'none'
           }}
         />
@@ -128,7 +129,7 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ onConfirmPreferences }) =
           onMouseDown={(e) => e.currentTarget.style.transform = 'scale(0.95)'}
           onMouseUp={(e) => e.currentTarget.style.transform = 'scale(1)'}
         >
-          <Send size={20} color="white" />
+          <Send size={20} color="#fff" />
         </button>
       </div>
     </div>

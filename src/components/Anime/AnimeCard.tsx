@@ -98,21 +98,21 @@ const AnimeCard: React.FC<AnimeCardProps> = ({ anime, index }) => {
         }}>
           <button 
             onClick={(e) => { e.stopPropagation(); handleSelect(); }}
-            style={{ width: '40px', height: '40px', borderRadius: '50%', background: isSelected ? 'var(--primary-color)' : 'rgba(255,255,255,0.1)', border: 'none', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'all 0.2s' }}
+            style={{ width: '40px', height: '40px', borderRadius: '50%', background: isSelected ? 'var(--primary-color)' : 'rgba(255,255,255,0.1)', border: 'none', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'all 0.2s' }}
             title={isSelected ? "Remove from Selection" : "Add to Selection"}
           >
             {isSelected ? <Check size={20} /> : <Plus size={20} />}
           </button>
           <button 
             onClick={(e) => { e.stopPropagation(); handleWatched(); }}
-            style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#10b981', border: 'none', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'all 0.2s' }}
+            style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#10b981', border: 'none', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'all 0.2s' }}
             title="Mark as Watched"
           >
             <Eye size={20} />
           </button>
           <button 
             onClick={(e) => { e.stopPropagation(); handleDumped(); }}
-            style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#ef4444', border: 'none', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'all 0.2s' }}
+            style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#ef4444', border: 'none', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'all 0.2s' }}
             title="Dump"
           >
             <Trash2 size={20} />
@@ -160,7 +160,7 @@ const AnimeCard: React.FC<AnimeCardProps> = ({ anime, index }) => {
               alignItems: 'center',
               justifyContent: 'center',
               gap: '10px',
-              color: 'white',
+              color: '#fff',
               cursor: 'pointer',
               fontSize: '1rem',
               fontWeight: 800,

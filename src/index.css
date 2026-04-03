@@ -2,25 +2,25 @@
 
 :root {
   --font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
-  --bg-color: #F2EBE3; /* Warm Cream - Godly style */
-  --text-color: #2D1B4D; /* Deep Purple - Godly style */
-  --text-primary: #2D1B4D;
-  --text-secondary: #5E468F;
-  --text-muted: #9A89C2;
+  --bg-color: #F8F5F2; /* Pure Godly Cream */
+  --text-color: #1A1A1A; /* Solid Black/Charcoal for maximum readability */
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --text-muted: #71717A;
   
-  --primary-color: #7AC9E1; /* Godly Blue */
-  --accent-blue: #7AC9E1;
-  --accent-pink: #FAD2E1;
-  --accent-mint: #7ED9C3;
-  --accent-yellow: #FFD166;
+  --primary-color: #000000; /* Contrast Black as Primary */
+  --accent-blue: #3B82F6;
+  --accent-pink: #EC4899;
+  --accent-mint: #10B981;
+  --accent-yellow: #F59E0B;
   
-  --primary-glow: rgba(122, 201, 225, 0.25);
-  --secondary-glow: rgba(250, 210, 225, 0.25);
+  --primary-glow: rgba(0, 0, 0, 0.05);
+  --secondary-glow: rgba(0, 0, 0, 0.02);
   
-  --glass-bg: rgba(255, 255, 255, 0.9);
-  --glass-border: rgba(45, 27, 77, 0.06);
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(0, 0, 0, 0.08);
   --glass-highlight: rgba(255, 255, 255, 1);
-  --hyper-gradient: linear-gradient(135deg, #7AC9E1 0%, #2D1B4D 100%);
+  --hyper-gradient: linear-gradient(135deg, #1A1A1A 0%, #4A4A4A 100%);
   --mobile-nav-height: 72px;
 }
 
@@ -52,9 +52,7 @@ body {
   align-items: center;
   min-height: 100vh;
   padding: 2rem;
-  background: radial-gradient(circle at top right, #e0f2fe, transparent 70%),
-              radial-gradient(circle at bottom left, #f1f5f9, transparent 70%),
-              #f8fafc;
+  background-color: var(--bg-color);
   width: 100%;
   position: relative;
   overflow: hidden;
@@ -159,7 +157,7 @@ body {
   background: var(--primary-color);
   color: #fff;
   border-color: var(--primary-color);
-  box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 /* Scrollbar Refinement */
@@ -192,7 +190,7 @@ body {
 }
 
 .markdown-body h1, .markdown-body h2, .markdown-body h3 {
-  color: white;
+  color: var(--text-primary);
   margin-top: 1.5rem;
   margin-bottom: 0.75rem;
   font-weight: 800;
@@ -221,7 +219,7 @@ body {
 }
 
 .markdown-body strong {
-  color: white;
+  color: var(--text-primary);
   font-weight: 700;
 }
 
@@ -241,9 +239,9 @@ body {
   left: 0;
   right: 0;
   height: var(--mobile-nav-height);
-  background: rgba(10, 10, 20, 0.8);
+  background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(20px);
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
   display: none;
   justify-content: space-around;
   align-items: center;

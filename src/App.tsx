@@ -61,8 +61,8 @@ const Header = ({ onSearchOpen }: { onSearchOpen: () => void }) => {
             display: 'flex',
             alignItems: 'center',
             gap: '8px',
-            background: 'rgba(255,255,255,0.05)',
-            border: '1px solid rgba(255,255,255,0.1)',
+            background: 'rgba(0, 0, 0, 0.04)',
+            border: '1px solid rgba(0, 0, 0, 0.08)',
             borderRadius: '12px',
             padding: '8px 16px',
             color: '#a1a1aa',
@@ -70,8 +70,8 @@ const Header = ({ onSearchOpen }: { onSearchOpen: () => void }) => {
             cursor: 'pointer',
             transition: 'all 0.2s'
           }}
-          onMouseEnter={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.08)'}
-          onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.05)'}
+          onMouseEnter={(e) => e.currentTarget.style.background = 'rgba(0, 0, 0, 0.06)'}
+          onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(0, 0, 0, 0.04)'}
         >
           <Search size={16} />
           <span>Search...</span>
@@ -84,7 +84,7 @@ const Header = ({ onSearchOpen }: { onSearchOpen: () => void }) => {
         style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.75rem', marginBottom: '1rem' }}
       >
         <div style={{ background: 'var(--primary-color)', borderRadius: '12px', padding: '0.5rem' }}>
-          <Sparkles size={32} color="white" />
+          <Sparkles size={32} color="#fff" />
         </div>
         <h1 style={{ fontSize: '2.5rem', fontWeight: 800, letterSpacing: '-0.025em' }}>
           AniBase<span style={{ color: 'var(--primary-color)' }}>AI</span>

@@ -61,7 +61,7 @@ const ListImport: React.FC = () => {
       <header style={{ textAlign: 'center' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '1rem', marginBottom: '1rem' }}>
           <div style={{ background: '#f43f5e', borderRadius: '14px', padding: '0.75rem' }}>
-            <Import size={32} color="white" />
+            <Import size={32} color="#fff" />
           </div>
           <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>
             List <span style={{ color: '#f43f5e' }}>Importer</span>
@@ -75,7 +75,7 @@ const ListImport: React.FC = () => {
       <div className="glass-panel" style={{ padding: '2.5rem', display: 'flex', flexDirection: 'column', gap: '2rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem', background: 'rgba(244, 63, 94, 0.05)', border: '1px solid rgba(244, 63, 94, 0.15)', borderRadius: '12px' }}>
           <ShieldCheck size={24} color="#f43f5e" />
-          <p style={{ fontSize: '0.9rem', color: '#fda4af', lineHeight: '1.5' }}>
+          <p style={{ fontSize: '0.9rem', color: '#e11d48', lineHeight: '1.5' }}>
             We only fetch <strong>Public lists</strong>. No password required. Your data is stored locally in your browser.
           </p>
         </div>
@@ -88,12 +88,12 @@ const ListImport: React.FC = () => {
             onChange={(e) => setUserName(e.target.value)}
             style={{
               width: '100%',
-              background: 'rgba(255, 255, 255, 0.03)',
-              border: '1px solid rgba(255, 255, 255, 0.1)',
+              background: 'rgba(0, 0, 0, 0.04)',
+              border: '1px solid rgba(0, 0, 0, 0.08)',
               borderRadius: '16px',
               padding: '1.25rem 1.5rem',
               paddingRight: '120px',
-              color: 'white',
+              color: 'var(--text-primary)',
               fontSize: '1.05rem',
               outline: 'none'
             }}
@@ -108,7 +108,7 @@ const ListImport: React.FC = () => {
               border: 'none',
               borderRadius: '10px',
               padding: '8px 16px',
-              color: 'white',
+              color: '#fff',
               cursor: 'pointer',
               fontWeight: 600,
               display: 'flex',
