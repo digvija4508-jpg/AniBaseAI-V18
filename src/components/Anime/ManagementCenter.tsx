@@ -152,7 +152,7 @@ const ManagementCenter: React.FC = () => {
                 <div style={{ opacity: 0.2, marginBottom: '2rem' }}>
                   <RotateCcw size={80} style={{ margin: '0 auto' }} />
                 </div>
-                <h3 style={{ fontSize: '1.5rem', fontWeight: 800, marginBottom: '0.5rem' }}>The archives are empty.</h3>
+                <h3 style={{ fontSize: '1.5rem', fontWeight: 800, marginBottom: '0.5rem', color: 'var(--text-primary)' }}>The archives are empty.</h3>
                 <p style={{ color: 'var(--text-secondary)' }}>You haven't filtered or selected any masterpieces in this category.</p>
               </div>
             )}

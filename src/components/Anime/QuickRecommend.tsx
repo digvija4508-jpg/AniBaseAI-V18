@@ -110,7 +110,7 @@ const QuickRecommend: React.FC = () => {
           <Zap size={40} color="var(--primary-color)" fill="var(--primary-color)" />
           <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Quick Discover</h2>
         </motion.div>
-        <p style={{ color: '#a1a1aa', fontSize: '1.1rem', maxWidth: '600px', margin: '0 auto' }}>
+        <p style={{ color: 'var(--text-secondary)', fontSize: '1.1rem', maxWidth: '600px', margin: '0 auto' }}>
           No slots, no persistent history. Just fast recommendations for when you're in a hurry.
         </p>
       </div>
@@ -204,7 +204,7 @@ const QuickRecommend: React.FC = () => {
           <AnimeGrid animes={filteredResults} isLoading={isLoading} />
         ) : (
           !isLoading && (
-            <div style={{ textAlign: 'center', padding: '4rem', color: '#52525b', border: '1px dashed #27272a', borderRadius: '24px' }}>
+            <div style={{ textAlign: 'center', padding: '4rem', color: 'var(--text-secondary)', border: '1px dashed var(--glass-border)', borderRadius: '24px' }}>
               Enter a vibe above to see instant results.
             </div>
           )

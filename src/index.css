@@ -148,14 +148,14 @@ body {
   border-radius: 12px;
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
-  color: #a1a1aa;
+  color: var(--text-secondary);
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .tab.active {
   background: var(--primary-color);
-  color: #fff;
+  color: #F8F5F2; /* Cream text on black background */
   border-color: var(--primary-color);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
@@ -260,7 +260,7 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 4px;
-  color: #71717a;
+  color: var(--text-secondary);
   text-decoration: none;
   font-size: 0.65rem;
 }
@@ -310,7 +310,16 @@ body {
 }
 
 @keyframes pulse {
-  0% { opacity: 0.5; }
-  50% { opacity: 0.8; }
-  100% { opacity: 0.5; }
+  0% { opacity: 0.3; }
+  50% { opacity: 0.5; }
+  100% { opacity: 0.3; }
+}
+
+::placeholder {
+  color: var(--text-muted) !important;
+  opacity: 0.8 !important;
+}
+
+input, textarea {
+  color: var(--text-primary) !important;
 }

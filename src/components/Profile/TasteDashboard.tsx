@@ -21,13 +21,13 @@ const TasteDashboard: React.FC = () => {
       <header style={{ textAlign: 'center' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '1rem', marginBottom: '1rem' }}>
           <div style={{ background: 'var(--primary-color)', borderRadius: '14px', padding: '0.75rem' }}>
-            <Activity size={32} color="white" />
+            <Activity size={32} color="#fff" />
           </div>
           <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>
             Taste <span style={{ color: 'var(--primary-color)' }}>Intelligence</span>
           </h2>
         </div>
-        <p style={{ color: '#a1a1aa', fontSize: '1.1rem' }}>
+        <p style={{ color: 'var(--text-secondary)', fontSize: '1.1rem' }}>
           Visualizing your anime psychology based on {totalInteractions} interactions.
         </p>
       </header>
@@ -48,7 +48,7 @@ const TasteDashboard: React.FC = () => {
             <TrendingUp size={28} />
           </div>
           <div>
-            <h4 style={{ color: '#71717a', fontSize: '0.9rem', marginBottom: '4px' }}>Watched & Liked</h4>
+            <h4 style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginBottom: '4px' }}>Watched & Liked</h4>
             <span style={{ fontSize: '2.5rem', fontWeight: 800 }}>{tasteProfile.totalWatched}</span>
           </div>
         </motion.div>
@@ -64,7 +64,7 @@ const TasteDashboard: React.FC = () => {
             <TrendingDown size={28} />
           </div>
           <div>
-            <h4 style={{ color: '#71717a', fontSize: '0.9rem', marginBottom: '4px' }}>Avoided / Removed</h4>
+            <h4 style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginBottom: '4px' }}>Avoided / Removed</h4>
             <span style={{ fontSize: '2.5rem', fontWeight: 800 }}>{tasteProfile.totalRemoved}</span>
           </div>
         </motion.div>
@@ -80,7 +80,7 @@ const TasteDashboard: React.FC = () => {
             <Star size={28} />
           </div>
           <div>
-            <h4 style={{ color: '#71717a', fontSize: '0.9rem', marginBottom: '4px' }}>Average Quality</h4>
+            <h4 style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginBottom: '4px' }}>Average Quality</h4>
             <span style={{ fontSize: '2.5rem', fontWeight: 800 }}>{tasteProfile.avgScore}%</span>
           </div>
         </motion.div>
@@ -108,9 +108,9 @@ const TasteDashboard: React.FC = () => {
               <div key={genre} style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem' }}>
                   <span style={{ fontWeight: 600 }}>{genre}</span>
-                  <span style={{ color: '#a1a1aa' }}>{count} matches</span>
+                  <span style={{ color: 'var(--text-muted)' }}>{count} matches</span>
                 </div>
-                <div style={{ height: '8px', background: 'rgba(255,255,255,0.03)', borderRadius: '4px', overflow: 'hidden' }}>
+                <div style={{ height: '8px', background: 'rgba(0,0,0,0.05)', borderRadius: '4px', overflow: 'hidden' }}>
                   <motion.div 
                     initial={{ width: 0 }}
                     animate={{ width: `${Math.min((count / tasteProfile.totalWatched) * 100, 100)}%` }}
@@ -141,9 +141,9 @@ const TasteDashboard: React.FC = () => {
               <div key={genre} style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem' }}>
                   <span style={{ fontWeight: 600 }}>{genre}</span>
-                  <span style={{ color: '#a1a1aa' }}>removed {count} times</span>
+                  <span style={{ color: 'var(--text-muted)' }}>removed {count} times</span>
                 </div>
-                <div style={{ height: '8px', background: 'rgba(255,255,255,0.03)', borderRadius: '4px', overflow: 'hidden' }}>
+                <div style={{ height: '8px', background: 'rgba(0,0,0,0.05)', borderRadius: '4px', overflow: 'hidden' }}>
                   <motion.div 
                     initial={{ width: 0 }}
                     animate={{ width: `${Math.min((count / tasteProfile.totalRemoved) * 100, 100)}%` }}
