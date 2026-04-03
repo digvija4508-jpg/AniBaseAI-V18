@@ -17,6 +17,7 @@ import SurpriseMe from './components/Anime/SurpriseMe';
 import GlobalSearch from './components/Search/GlobalSearch';
 import MobileNav from './components/Navigation/MobileNav';
 import CinematicStory from './components/Chat/CinematicStory';
+import ScrollToTop from './components/Navigation/ScrollToTop';
 import { useKeyboardShortcuts } from './hooks/useKeyboardShortcuts';
 import { useRecommendations } from './hooks/useRecommendations';
 import { Sparkles, MessageSquare, Zap, Layout, Flame, Search } from 'lucide-react';
@@ -104,6 +105,7 @@ function App() {
 
   return (
     <div className={`app-container ${secretMode ? 'secret-mode' : ''}`}>
+      <ScrollToTop />
       <GlobalSearch isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
       {/* Background Animated Elements */}
       <motion.div

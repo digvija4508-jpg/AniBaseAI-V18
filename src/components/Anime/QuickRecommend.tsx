@@ -55,8 +55,25 @@ const QuickRecommend: React.FC = () => {
       ];
 
       const aiResponse = await getGroqCompletion(prompt);
-      const cleanedJson = aiResponse.replace(/```json|```/g, '').trim();
-      const titles: string[] = JSON.parse(cleanedJson);
+      
+      // Robust JSON extraction
+      let titles: string[] = [];
+      const jsonMatch = aiResponse.match(/\[.*\]/s);
+      if (jsonMatch) {
+        try {
+          titles = JSON.parse(jsonMatch[0]);
+        } catch (e) {
+          console.error('Failed to parse matched JSON:', e);
+        }
+      } else {
+        // Fallback for line-separated titles
+        titles = aiResponse.split('\n')
+          .map(t => t.replace(/^\d+\.\s*|^\-\s*|^"|^'|"$|'$/g, '').trim())
+          .filter(t => t.length > 5 && t.length < 100)
+          .slice(0, 8);
+      }
+
+      if (titles.length === 0) throw new Error('No titles found');
 
       const adultMode = isAdultQuery(query);
       const fetchedAnimes: Anime[] = [];

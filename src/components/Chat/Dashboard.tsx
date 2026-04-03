@@ -4,8 +4,6 @@ import { useRecommendations } from '../../hooks/useRecommendations';
 import { Plus, MessageSquare, ArrowRight, X, Activity, Star, Zap } from 'lucide-react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
-import BackgroundSpline from '../Spline/BackgroundSpline';
-
 const Dashboard: React.FC = () => {
   const { slots, createSlot, deleteSlot, updateSlotRecommendations } = useRecommendations();
   const [showNewSlotModal, setShowNewSlotModal] = useState(false);
@@ -58,7 +56,6 @@ const Dashboard: React.FC = () => {
 
   return (
     <div style={{ width: '100%', maxWidth: '1200px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '3rem', position: 'relative' }}>
-      <BackgroundSpline scene="https://prod.spline.design/7L9WioCWuWBbjZO3eWI0jdPb/scene.splinecode" opacity={0.5} />
       
       {/* Premium Greeting Banner */}
       <motion.section 

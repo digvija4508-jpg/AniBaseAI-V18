@@ -4,7 +4,6 @@ import { Flame, CalendarDays, Trophy, Loader2 } from 'lucide-react';
 import { getTrending, getCurrentSeason, getTopRated } from '../../services/AnilistService';
 import AnimeGrid from './AnimeGrid';
 import type { Anime } from '../../types/anime';
-import BackgroundSpline from '../Spline/BackgroundSpline';
 
 const Trending: React.FC = () => {
   const [trending, setTrending] = useState<Anime[]>([]);
@@ -45,7 +44,6 @@ const Trending: React.FC = () => {
 
   return (
     <div style={{ width: '100%', maxWidth: '1400px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '4rem', position: 'relative' }}>
-      <BackgroundSpline scene="https://prod.spline.design/7L9WioCWuWBbjZO3eWI0jdPb/scene.splinecode" opacity={0.7} />
       
       {/* Hero Header */}
       <motion.div 
