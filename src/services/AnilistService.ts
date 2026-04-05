@@ -49,6 +49,46 @@ export const searchAnime = async (variables: { search?: string; genre?: string; 
   }
 };
 
+export const searchAnimeBulk = async (variables: { 
+  search?: string; 
+  genres?: string[]; 
+  tags?: string[]; 
+  isAdult?: boolean;
+  perPage?: number;
+}): Promise<Anime[]> => {
+  const BULK_QUERY = gql`
+    query ($search: String, $genres: [String], $tags: [String], $isAdult: Boolean, $perPage: Int) {
+      Page(page: 1, perPage: $perPage) {
+        media(search: $search, genre_in: $genres, tag_in: $tags, type: ANIME, sort: POPULARITY_DESC, isAdult: $isAdult) {
+          id
+          title { romaji english native }
+          description
+          coverImage { large medium color }
+          bannerImage
+          genres
+          averageScore
+          episodes
+          status
+          seasonYear
+          trailer { id site }
+          externalLinks { url site icon }
+        }
+      }
+    }
+  `;
+  try {
+    const data = await request<AnilistResponse>(ANILIST_URL, BULK_QUERY, { 
+      ...variables, 
+      perPage: variables.perPage ?? 50,
+      isAdult: variables.isAdult ?? false 
+    });
+    return data.Page.media;
+  } catch (error) {
+    console.error('Error fetching bulk anime from AniList:', error);
+    return [];
+  }
+};
+
 
 export const getAnimeByTitle = async (title: string, isAdult: boolean = false): Promise<Anime | null> => {
   const cleanTitle = title

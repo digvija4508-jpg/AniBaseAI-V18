@@ -30,7 +30,7 @@ export const getGroqCompletion = async (messages: ChatMessage[]): Promise<string
           ...messages
         ],
         temperature: 0.7,
-        max_completion_tokens: 1024,
+        max_completion_tokens: 4096,
         top_p: 1,
         stream: false
       })
