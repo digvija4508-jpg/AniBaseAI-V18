@@ -264,7 +264,7 @@ const SlotWorkspace: React.FC = () => {
     <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '2rem', height: 'calc(100vh - 100px)', paddingBottom: '100px' }}>
       <header style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
         <button 
-          onClick={() => navigate(-1)}
+          onClick={() => navigate('/hub')}
           style={{ background: 'var(--bg-color)', border: '1px solid var(--glass-border)', borderRadius: '10px', padding: '8px', color: 'var(--text-primary)', cursor: 'pointer' }}
         >
           <ArrowLeft size={18} />
@@ -282,11 +282,11 @@ const SlotWorkspace: React.FC = () => {
               display: 'flex',
               alignItems: 'center',
               gap: '8px',
-              background: 'white',
+              background: 'var(--text-primary)',
               border: 'none',
               borderRadius: '10px',
               padding: '8px 16px',
-              color: 'black',
+              color: '#fff',
               cursor: 'pointer',
               fontSize: '0.85rem',
               fontWeight: 800
@@ -323,7 +323,7 @@ const SlotWorkspace: React.FC = () => {
         <div className="glass-panel" style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
            <div ref={scrollRef} style={{ flex: 1, overflowY: 'auto', padding: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
              {slot.messages.length === 0 && (
-               <div style={{ textAlign: 'center', color: '#a1a1aa', marginTop: '2rem' }}>
+               <div style={{ textAlign: 'center', color: 'var(--text-muted)', marginTop: '2rem' }}>
                  <Sparkles size={32} style={{ marginBottom: '1rem', opacity: 0.5 }} />
                  <p>Describe what you're looking for! Plot, mood, characters... I'm all ears.</p>
                </div>
@@ -348,7 +348,7 @@ const SlotWorkspace: React.FC = () => {
                   <div 
                     className="markdown-body" 
                     style={{ 
-                      color: msg.role === 'assistant' ? 'var(--text-secondary)' : 'white',
+                      color: msg.role === 'assistant' ? 'var(--text-secondary)' : '#fff',
                       fontSize: '0.95rem'
                     }}
                   >
@@ -376,7 +376,7 @@ const SlotWorkspace: React.FC = () => {
              <button
                onClick={handleSendMessage}
                disabled={isTyping}
-               style={{ background: 'var(--primary-color)', color: 'white', border: 'none', borderRadius: '8px', padding: '8px', cursor: 'pointer', opacity: isTyping ? 0.5 : 1 }}
+               style={{ background: 'var(--primary-color)', color: '#fff', border: 'none', borderRadius: '8px', padding: '8px', cursor: 'pointer', opacity: isTyping ? 0.5 : 1 }}
              >
                <Send size={18} />
              </button>
@@ -393,7 +393,7 @@ const SlotWorkspace: React.FC = () => {
             
             <button 
               onClick={() => setShowFilters(!showFilters)}
-              style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(255,255,255,0.05)', border: '1px solid var(--glass-border)', borderRadius: '8px', padding: '6px 12px', color: 'white', cursor: 'pointer', fontSize: '0.85rem' }}
+              style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(0, 0, 0, 0.05)', border: '1px solid var(--glass-border)', borderRadius: '8px', padding: '6px 12px', color: 'var(--text-primary)', cursor: 'pointer', fontSize: '0.85rem' }}
             >
               <Filter size={14} />
               Filters
@@ -411,7 +411,7 @@ const SlotWorkspace: React.FC = () => {
               >
                 <div className="glass-panel" style={{ padding: '1.25rem', display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', borderRadius: '16px' }}>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                    <label style={{ fontSize: '0.8rem', color: '#a1a1aa' }}>Min Score: {filters.minScore / 10}</label>
+                    <label style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Min Score: {filters.minScore / 10}</label>
                     <input 
                       type="range" min="0" max="100" step="10" 
                       value={filters.minScore} 
@@ -420,7 +420,7 @@ const SlotWorkspace: React.FC = () => {
                     />
                   </div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                    <label style={{ fontSize: '0.8rem', color: '#a1a1aa' }}>After Year: {filters.minYear}</label>
+                    <label style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>After Year: {filters.minYear}</label>
                     <input 
                       type="range" min="1980" max="2025" step="5" 
                       value={filters.minYear} 
@@ -429,7 +429,7 @@ const SlotWorkspace: React.FC = () => {
                     />
                   </div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                    <label style={{ fontSize: '0.8rem', color: '#a1a1aa' }}>Min Episodes: {filters.minEpisodes}</label>
+                    <label style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Min Episodes: {filters.minEpisodes}</label>
                     <input 
                       type="range" min="0" max="100" step="12" 
                       value={filters.minEpisodes} 
